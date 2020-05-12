@@ -1,6 +1,6 @@
 # Sommaire 
     1. Installation
-    
+    [2. Composer](https://github.com/nicolasrll/blog/wiki#composer)
     3. Twig
     4. Bootstrap
     5. Sécurité
