@@ -29,7 +29,15 @@ Résultat obtenu dans composer.json:
 
 # 4. Bootstrap
 Bootstrap a été installé avec Composer pour apporter une meilleure gestion des dépendances.
-Se référencer [ici](https://getbootstrap.com/docs/3.4/getting-started/#download-composer) pour l'installation
+Se référer [ici](https://getbootstrap.com/docs/3.4/getting-started/#download-composer) pour l'installation.
+Pour utiliser Bootstrap avec Composer, j'ai suivi ce [post](https://stackoverflow.com/questions/38202654/use-bootstrap-with-composer) (cf la réponse de Rahul Shinde) sur le forum pour déplacer mon Bootstrap dans mon dossier public.
+
+    "scripts": {
+        "post-update-cmd": [
+            "rm -rf public/bootstrap",
+            "cp -R vendor/twbs/bootstrap/dist public/bootstrap"
+        ]
+    }
 
 # 5. Sécurité
 Liste des failles couvertes pour ce projet et mécanismes mis en place:
