@@ -4,15 +4,18 @@
 * [3. Twig](https://github.com/nicolasrll/blog/wiki#twig)
 * [4. Bootstrap](https://github.com/nicolasrll/blog/wiki#bootstrap)
 * [5. Sécurité](https://github.com/nicolasrll/blog/wiki#s%C3%A9curit%C3%A9)
+* [6. Qualité](https://github.com/nicolasrll/blog/wiki/Home/_edit#6-qualit%C3%A9)
+   * [6.1 PHPStan](https://github.com/nicolasrll/blog/wiki/Home/_edit#61-php-stan)
+   * [6.2 Code Climate](https://github.com/nicolasrll/blog/wiki/Home/_edit#6-qualit%C3%A9)
 
-# Installation
+# 1. Installation
 
-# Composer
+# 2. Composer
 Pour installer Composer, se référencer à la documentation officielle:
 * [Linux, Unix, MacOS](https://getcomposer.org/doc/00-intro.md#installation-linux-unix-macos)
 * [Windows](https://getcomposer.org/doc/00-intro.md#installation-windows)
 
-# Twig
+# 3. Twig
 Une [installation simple](https://twig.symfony.com/doc/3.x/installation.html) a été réalisé à l'intérieur du dossier du projet
 Résultat obtenu dans composer.json:
 
@@ -22,11 +25,11 @@ Résultat obtenu dans composer.json:
         }
     }
 
-# Bootstrap
+# 4. Bootstrap
 Bootstrap a été installé avec Composer pour apporter une meilleure gestion des dépendances.
 Se référencer [ici](https://getbootstrap.com/docs/3.4/getting-started/#download-composer) pour l'installation
 
-# Sécurité
+# 5. Sécurité
 Liste des failles couvertes pour ce projet et mécanismes mis en place:
 Nom de la faille | Mécanisme(s) appliqué(s)
 -----------------|--------------------------
@@ -38,3 +41,14 @@ Session hijacking | utilisation de HTTPS systématiquement (à confirmer lors de
 [session.cookie_httponly](https://www.php.net/manual/fr/session.configuration.php#ini.session.cookie-httponly): permet de rendre le cookie accessible uniquement via HTTP. Ce qui rend le cookie inacessible par des langages de script tel que JS. Permet également de limiter en partie les attaques XSS (selon les navigateurs)
 [session.use_only_cookies](https://www.php.net/manual/fr/session.configuration.php#ini.session.use-only-cookies): permet d'utiliser uniquement les cookies pour stocker les identifiants de sessions. Son activation permet d'éviter les attaques qui utilisent des identifiants de session dans les URL
 
+# 6. Qualité
+   ## 6.1 PHP Stan
+Sert à trouvé des bugs et des erreurs dans le code sans exécuter de test. 
+[Documentation officielle](https://phpstan.org/)
+[Repo Github](https://github.com/phpstan/phpstan)
+
+   ## 6.2 Code Climate
+Intégrer au workflow Github, Code Climate analyse le code avec des analyses statiques et configurables. Améliorer la qualité du code en remontant les choses à améliorer et va jusqu'à bloquer la validation des pull request
+
+ ## WIP
+WIP apporte à l'auteur d'une pull request la possibilité de la mettre en attente en ajoutant "WIP" dans le titre de la PR et ainsi permettre de continuer à travailler sur le code à livrer pour la PR
