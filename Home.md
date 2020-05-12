@@ -7,6 +7,8 @@
 * [6. Qualité](https://github.com/nicolasrll/blog/wiki/Home/_edit#6-qualit%C3%A9)
    * [6.1 PHPStan](https://github.com/nicolasrll/blog/wiki/Home/_edit#61-php-stan)
    * [6.2 Code Climate](https://github.com/nicolasrll/blog/wiki/Home/_edit#6-qualit%C3%A9)
+   * [6.3 WIP](https://github.com/nicolasrll/blog/wiki/Home/_edit#wip)
+
 
 # 1. Installation
 
@@ -50,5 +52,6 @@ Sert à trouvé des bugs et des erreurs dans le code sans exécuter de test.
    ## 6.2 Code Climate
 Intégrer au workflow Github, Code Climate analyse le code avec des analyses statiques et configurables. Améliorer la qualité du code en remontant les choses à améliorer et va jusqu'à bloquer la validation des pull request
 
- ## WIP
-WIP apporte à l'auteur d'une pull request la possibilité de la mettre en attente en ajoutant "WIP" dans le titre de la PR et ainsi permettre de continuer à travailler sur le code à livrer pour la PR
+ ## 6.3 WIP
+WIP apporte à l'auteur d'une pull request la possibilité de la mettre en attente en ajoutant "WIP" dans le titre de la PR et ainsi permettre de continuer à travailler sur le code à livrer pour la PR.
+[Github](https://github.com/apps/wip)
