@@ -41,12 +41,12 @@ Pour utiliser Bootstrap avec Composer, j'ai suivi ce [post](https://stackoverflo
 
 # 5. Sécurité
 Liste des failles couvertes pour ce projet et mécanismes mis en place:
-Nom de la faille | Mécanisme(s) appliqué(s)
------------------|--------------------------
-SQL Injection | requêtes préparés
-XSS | échappement intégré à Twig avec le filtre raw 
-CSRF | jeton CSRF dans le formulaire
-Session hijacking | utilisation de HTTPS systématiquement (à confirmer lors de l'hébergement!), vérifier que session_use_only_cookie vaut 1, paramétrer session.cookie_httponly à 1
+Nom de la faille | Quoi | Mécanisme(s) appliqué(s)
+-----------------|------|--------------------------
+SQL Injection | Consiste à placer des requête malveillante dans les instructions SQL dans le but de s'attaquer aux données (récupération, altération, destruction) | requêtes préparés
+XSS | Passer du code via un langage de script dans des balise input pour compromettre et exploiter le système | échappement intégré à Twig avec le filtre raw 
+CSRF | Force un utilisateur final à exécuter des actions indésirables sur une application Web dans laquelle il est actuellement authentifié. Les attaques CSRF ciblent spécifiquement les demandes de changement d'état, pas le vol de données, car l'attaquant n'a aucun moyen de voir la réponse à la demande falsifiée. | jeton CSRF dans le formulaire
+Session hijacking | Il s'agit d'exploiter une sesssion existante pour accéder à des informations ou des services sur un systèmet | utilisation de HTTPS systématiquement (à confirmer lors de l'hébergement!), vérifier que session_use_only_cookie vaut 1, paramétrer session.cookie_httponly à 1
 
 [session.cookie_httponly](https://www.php.net/manual/fr/session.configuration.php#ini.session.cookie-httponly): permet de rendre le cookie accessible uniquement via HTTP. Ce qui rend le cookie inacessible par des langages de script tel que JS. Permet également de limiter en partie les attaques XSS (selon les navigateurs)
 [session.use_only_cookies](https://www.php.net/manual/fr/session.configuration.php#ini.session.use-only-cookies): permet d'utiliser uniquement les cookies pour stocker les identifiants de sessions. Son activation permet d'éviter les attaques qui utilisent des identifiants de session dans les URL
